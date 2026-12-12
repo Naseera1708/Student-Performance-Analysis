@@ -1,0 +1,34 @@
+STUDENT PERFORMANCE DATA ANALYSIS
+==================================================
+
+Total Students Analysed: 1000
+
+Overall Average Marks: 67.77
+
+SUBJECT-WISE AVERAGES
+Math Score: 66.09
+Reading Score: 69.17
+Writing Score: 68.05
+
+Highest Average Subject: Reading Score
+Lowest Average Subject: Math Score
+
+GRADE DISTRIBUTION
+Grade C: 261 students
+Grade D: 256 students
+Grade E: 182 students
+Grade B: 146 students
+Grade F: 103 students
+Grade A: 52 students
+
+PERFORMANCE DISTRIBUTION
+Good: 391 students
+Excellent: 324 students
+Average: 255 students
+Needs Improvement: 30 students
+
+TOP-PERFORMING STUDENT
+Average Marks: 100.00
+Total Marks: 300
+
+ANALYSIS COMPLETED SUCCESSFULLY
